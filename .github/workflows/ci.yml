@@ -27,3 +27,32 @@ jobs:
             echo "Checking $file"
             ruby -c "$file"
           done
+
+  formulae:
+    # Syntax checks pass on formulae that cannot build; install and test each
+    # one from this checkout so a broken install step fails CI.
+    runs-on: macos-latest
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: 1
+      HOMEBREW_NO_INSTALL_CLEANUP: 1
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Tap this checkout
+        run: |
+          tap="$(brew --repository)/Library/Taps/the-protobuf-project"
+          mkdir -p "$tap"
+          rm -rf "$tap/homebrew-tap"
+          ln -s "$GITHUB_WORKSPACE" "$tap/homebrew-tap"
+
+      - name: Install and test formulae
+        run: |
+          for file in Formula/*.rb; do
+            name="the-protobuf-project/tap/$(basename "$file" .rb)"
+            echo "::group::$name"
+            brew install --formula "$name"
+            brew test "$name"
+            echo "::endgroup::"
+          done
