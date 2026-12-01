@@ -6,25 +6,25 @@ cask "protoc-gen-store" do
     end
   end
 
-  version "1.10.0"
+  version "1.10.1"
 
   on_macos do
     on_arm do
-      sha256 "9c79e5eb568fe4c58bd7972e541011e8806fe1b88e017ce8d2fda16d90bd8e69"
+      sha256 "e605581371b66913c260568ef4325d95e9d10caf790b91adf91df83a3857a976"
       url "https://github.com/the-protobuf-project/store/releases/download/v#{version}/protoc-gen-store_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d99ebaa6b5dfa51ce758bfeeeda212d4e2821bf3ce83c2c3822775dcdb22af60"
+      sha256 "46ccd15a0d71e79df187f4462a785bb8ed96d7dc0de92fbb9db6020cd5c6203e"
       url "https://github.com/the-protobuf-project/store/releases/download/v#{version}/protoc-gen-store_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "ba8e28abdadd2ca1e3ca99b97e61453ec9a96c1165f96d69faf9c52c32572438"
+      sha256 "6c147a3bcc5b5effef1d841dbfc2862da50f417a9d545b934c0374857cc7c36e"
       url "https://github.com/the-protobuf-project/store/releases/download/v#{version}/protoc-gen-store_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "23f9509e9dc33417a856be3dd0d84ec351cae4a48222c8f46af2145ca85d0a8e"
+      sha256 "8663c06af1a05e482da49cbf92a450599d94ed23a29fc776b1a93980685d0c3d"
       url "https://github.com/the-protobuf-project/store/releases/download/v#{version}/protoc-gen-store_#{version}_linux_amd64.tar.gz"
     end
   end
