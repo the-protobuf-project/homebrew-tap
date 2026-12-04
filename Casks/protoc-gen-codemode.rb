@@ -6,25 +6,25 @@ cask "protoc-gen-codemode" do
     end
   end
 
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      sha256 "0af372062395a21ba0a54fdd2c8ae4e3340d7ca36a9f7d1c6617d861c009ec1d"
+      sha256 "83815850b6ca9c68747cc5073d92f62fcb6c14dec02ff2bef5710b345e55e649"
       url "https://github.com/the-protobuf-project/codemode/releases/download/v#{version}/protoc-gen-codemode_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a1aa06b8032a2283267ca25681645711af7ce9de304f1de01ba980d2a9733490"
+      sha256 "0954b6027e8c413ad530debe7d62aa64884013e799d4d80c3e73840d674e74cc"
       url "https://github.com/the-protobuf-project/codemode/releases/download/v#{version}/protoc-gen-codemode_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "d294b7ce6dd7c156ddf53ee22567412e139f4ee4ff7be862635351be84a37c3f"
+      sha256 "bb7e8d7b7de43f9bb73d2f79806bfb41afebe853689e2bdb2a774b6060cc2150"
       url "https://github.com/the-protobuf-project/codemode/releases/download/v#{version}/protoc-gen-codemode_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "068e4c44e5518b3f145a605813159300618acacb63b2fa0dbca49467514a0ed2"
+      sha256 "12a760598adcce037304afdabc1c26a30db2373a7e153e2389ee1ff68f0061b5"
       url "https://github.com/the-protobuf-project/codemode/releases/download/v#{version}/protoc-gen-codemode_#{version}_linux_amd64.tar.gz"
     end
   end
