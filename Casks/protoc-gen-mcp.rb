@@ -6,25 +6,25 @@ cask "protoc-gen-mcp" do
     end
   end
 
-  version "1.8.0"
+  version "1.9.0"
 
   on_macos do
     on_arm do
-      sha256 "5a52e72909666304ce76770021ec2ebc614245162debfeadbc5655d428f12b56"
+      sha256 "93217b22a9ca28c0b49e9e5ca558618e41972305f0a52029869548eaa391908b"
       url "https://github.com/the-protobuf-project/mcp/releases/download/v#{version}/protoc-gen-mcp_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "54501ab825b40a9184f1d522d936f7bbd1bb4cc3244b6bf43f7f22f027f240ae"
+      sha256 "3ddc7af682dbe08b6d6b5748f95e7e1952e3ccd4121e0c508bec8225fc70b71c"
       url "https://github.com/the-protobuf-project/mcp/releases/download/v#{version}/protoc-gen-mcp_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f821ff7fb06ff0a8e04dfdd034790c3a2d0087d73d1e496327eaa971d5369080"
+      sha256 "1655ea6353af41a3d730a665281575bc660b108304b7d14ff2fbfaaf5213d2d4"
       url "https://github.com/the-protobuf-project/mcp/releases/download/v#{version}/protoc-gen-mcp_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c401af013cb959f79d3b86fe96820f0ed1b0a08fd0f5b1b6a91a4b16c5754252"
+      sha256 "a123b427e3390db8f46a208c2e12daf06b0c6ee7424ce397c1f2c39b09567587"
       url "https://github.com/the-protobuf-project/mcp/releases/download/v#{version}/protoc-gen-mcp_#{version}_linux_amd64.tar.gz"
     end
   end
