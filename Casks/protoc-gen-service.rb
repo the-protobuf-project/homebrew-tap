@@ -6,25 +6,25 @@ cask "protoc-gen-service" do
     end
   end
 
-  version "0.7.0"
+  version "0.8.0"
 
   on_macos do
     on_arm do
-      sha256 "715a89cd8c1bc3a581b50ec3e5226ea1ea5e5b007f102dd58f5679860dc8b77a"
+      sha256 "f2478324efc28e0c493b70b13884d0ea492fcae6bedf3ca0a631c73f3cd21cd9"
       url "https://github.com/the-protobuf-project/service/releases/download/v#{version}/protoc-gen-service_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a790f324bad504b7f9612d5adece243cda8ef870cb8e501365fb758e248ea1eb"
+      sha256 "90569e8e7f458844da8a553e85c99eef06f621716d2a341c3f2c62ec1ba58eb4"
       url "https://github.com/the-protobuf-project/service/releases/download/v#{version}/protoc-gen-service_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "000f9c75404cc8a3d8d053de01066325b6bcc6c8356a7ef27dba35c2c30eac2f"
+      sha256 "eee00ac5baf7152d7c359b741a0950c80b89bf4782f4fb4e6dacfc9327fb2f0c"
       url "https://github.com/the-protobuf-project/service/releases/download/v#{version}/protoc-gen-service_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b5eb6059c7ae7987b3650dc965029bd94751fd4d651fecef76362e068203ed0e"
+      sha256 "181bc0eb62e3f60f27f26c80d07cc0f283737e558433c091a24fe3e226352543"
       url "https://github.com/the-protobuf-project/service/releases/download/v#{version}/protoc-gen-service_#{version}_linux_amd64.tar.gz"
     end
   end
