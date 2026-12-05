@@ -7,25 +7,25 @@ cask "buffers" do
     end
   end
 
-  version "0.2.3"
+  version "0.2.4"
 
   on_macos do
     on_arm do
-      sha256 "1b3012ac308f2c1cf287410e1f6250368d095a7d026d2cc9a970cfc283922713"
+      sha256 "f5587e46bd6c41e958d3b315edf60b87c6d5847515420e63894498db44b40d14"
       url "https://github.com/the-protobuf-project/buffers/releases/download/v#{version}/buffers_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "186361687b339bc0353e605e2ffc4d6607f6fdd5d89708a8a61820487562e814"
+      sha256 "8865f92f1cb2e5748da38ce91e8538baa036dcbc8e5a62188e842b76f772d0f5"
       url "https://github.com/the-protobuf-project/buffers/releases/download/v#{version}/buffers_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "92eb00ac639e32526405280fb6c8bf8169e8c2d2697cd994b6b36e1a93091815"
+      sha256 "561e50ac1f6f0565a08a3f85ce95e7ea37611771e9c2075ee2f31015da86680f"
       url "https://github.com/the-protobuf-project/buffers/releases/download/v#{version}/buffers_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "26b2bbc930d070bef7dce88d798aec31e647e96ddc06c8cb27e33aa5466de3ed"
+      sha256 "3c1ea150c27b3480b502ced53b86110513fb83922a22e80c80af271a9e38e638"
       url "https://github.com/the-protobuf-project/buffers/releases/download/v#{version}/buffers_#{version}_linux_amd64.tar.gz"
     end
   end
