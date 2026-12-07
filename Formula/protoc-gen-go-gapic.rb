@@ -5,21 +5,21 @@
 class ProtocGenGoGapic < Formula
   desc "GAPIC protoc plugin for Go (protoc-gen-go_gapic), redistributed from googleapis/gapic-generator-go"
   homepage "https://github.com/the-protobuf-project/gapic"
-  version "0.66.1"
+  version "0.67.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/the-protobuf-project/gapic/releases/download/v0.66.1/protoc-gen-go_gapic_0.66.1_darwin_amd64.tar.gz"
-      sha256 "ef05a2e21640ffb2c7123e676f73573ecae63bd795f6ce9480c9eada5629297c"
+      url "https://github.com/the-protobuf-project/gapic/releases/download/v0.67.0/protoc-gen-go_gapic_0.67.0_darwin_amd64.tar.gz"
+      sha256 "d7f06b21c47b8b8628ca94065e750aeed2c9c4391b3fa83ab8b442838e38609e"
 
       define_method(:install) do
         bin.install "protoc-gen-go_gapic"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/the-protobuf-project/gapic/releases/download/v0.66.1/protoc-gen-go_gapic_0.66.1_darwin_arm64.tar.gz"
-      sha256 "57bde54f7dedf907f86b22b0f32eb1dde428d8f8d01f4de64ca703f14a8e72d0"
+      url "https://github.com/the-protobuf-project/gapic/releases/download/v0.67.0/protoc-gen-go_gapic_0.67.0_darwin_arm64.tar.gz"
+      sha256 "4ff400ee0a3291f56b207a9b208a39d415b5f8b85eafc4793aa68c3fb94bce8b"
 
       define_method(:install) do
         bin.install "protoc-gen-go_gapic"
@@ -29,15 +29,15 @@ class ProtocGenGoGapic < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/the-protobuf-project/gapic/releases/download/v0.66.1/protoc-gen-go_gapic_0.66.1_linux_amd64.tar.gz"
-      sha256 "eb55516bd3fd4b8e708e9da9bc8f2c597837414f42cac8a238b9fcf328d81ba5"
+      url "https://github.com/the-protobuf-project/gapic/releases/download/v0.67.0/protoc-gen-go_gapic_0.67.0_linux_amd64.tar.gz"
+      sha256 "98e5bd3c65357a3e0ac38935f5602dd0694e52e0858e12472fc1812df17d51f4"
       define_method(:install) do
         bin.install "protoc-gen-go_gapic"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/the-protobuf-project/gapic/releases/download/v0.66.1/protoc-gen-go_gapic_0.66.1_linux_arm64.tar.gz"
-      sha256 "1c3016966b5d9e154bedb229b55873b4029ba0040ecc4d0f21f02c6b9da30da1"
+      url "https://github.com/the-protobuf-project/gapic/releases/download/v0.67.0/protoc-gen-go_gapic_0.67.0_linux_arm64.tar.gz"
+      sha256 "e172d81914d64ab6fd2b8eca84a8c9ba83da481ecefc0ca1e708efccd3f6f9df"
       define_method(:install) do
         bin.install "protoc-gen-go_gapic"
       end
