@@ -2,26 +2,26 @@ class Librarian < Formula
   desc "Rust GAPIC client generator (googleapis/librarian)"
   homepage "https://github.com/the-protobuf-project/gapic"
   license "Apache-2.0"
-  version "0.55.0"
+  version "0.58.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/the-protobuf-project/gapic/releases/download/rs-v0.55.0/librarian_0.55.0_darwin_arm64.tar.gz"
-      sha256 "26908567ff53f74d7fc36756fb0b2c401972d984e8160eedb4df89bc07468583"
+      url "https://github.com/the-protobuf-project/gapic/releases/download/rs-v0.58.0/librarian_0.58.0_darwin_arm64.tar.gz"
+      sha256 "ac7a7fe6f288dc83508eae135a154b4e36c0dd1238f813257d8b735df44e414f"
     end
     on_intel do
-      url "https://github.com/the-protobuf-project/gapic/releases/download/rs-v0.55.0/librarian_0.55.0_darwin_amd64.tar.gz"
-      sha256 "ea5f6858cb3598221336adebaaec6b28fc3e582d0daebb8b603bbc5d6ea488df"
+      url "https://github.com/the-protobuf-project/gapic/releases/download/rs-v0.58.0/librarian_0.58.0_darwin_amd64.tar.gz"
+      sha256 "2a545a0bd51230fff3522b5afef1c2299d8b907aa31eac094ce79209af50e2f5"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/the-protobuf-project/gapic/releases/download/rs-v0.55.0/librarian_0.55.0_linux_arm64.tar.gz"
-      sha256 "7b0537191240ec811fbd99ae2fd36dee4e8859a6ecbf0c0b8ee63699e3c76800"
+      url "https://github.com/the-protobuf-project/gapic/releases/download/rs-v0.58.0/librarian_0.58.0_linux_arm64.tar.gz"
+      sha256 "dab2585d02221ae6ca96b36723a1681fa9b1a98dd66cf29b5bf679ba8bbad8c1"
     end
     on_intel do
-      url "https://github.com/the-protobuf-project/gapic/releases/download/rs-v0.55.0/librarian_0.55.0_linux_amd64.tar.gz"
-      sha256 "59a4e688a34f10ff932e8800e30bffadfffb87894fa170dde221a4bf61b113c8"
+      url "https://github.com/the-protobuf-project/gapic/releases/download/rs-v0.58.0/librarian_0.58.0_linux_amd64.tar.gz"
+      sha256 "be10636ce47a359aaa903d7ee8cca6eda7d3db68a0802f02714ba1fc987574d4"
     end
   end
 
