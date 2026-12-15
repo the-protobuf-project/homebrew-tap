@@ -3,10 +3,10 @@ class ProtocGenPythonGapic < Formula
 
   desc "GAPIC protoc plugin for Python (protoc-gen-python_gapic)"
   homepage "https://github.com/the-protobuf-project/gapic"
-  url "https://github.com/the-protobuf-project/gapic/releases/download/py-v1.44.4/gapic_generator-1.44.4.tar.gz"
-  sha256 "641b83897ce39a83011fe5d17b0cdd1346fb376377b828fcfc9b759090e417c7"
+  url "https://github.com/the-protobuf-project/gapic/releases/download/py-v1.45.1/gapic_generator-1.45.1.tar.gz"
+  sha256 "6e1c8538c897ae11373acb5162eec94fde4cfe97bea2c6513a0a0757f2b2ace1"
   license "Apache-2.0"
-  version "1.44.4"
+  version "1.45.1"
 
   depends_on "python@3.12"
 
