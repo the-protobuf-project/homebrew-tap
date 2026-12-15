@@ -1,10 +1,10 @@
 class ProtocGenTypescriptGapic < Formula
   desc "GAPIC protoc plugin for TypeScript/Node (protoc-gen-typescript_gapic)"
   homepage "https://github.com/the-protobuf-project/gapic"
-  url "https://github.com/the-protobuf-project/gapic/releases/download/ts-v5.7.3/protoc-gen-typescript_gapic_5.7.3.tar.gz"
-  sha256 "c987d73047831b9b1c0e64e7eb16df1d3ab6a0406363a04b0b08af2e2b9e388d"
+  url "https://github.com/the-protobuf-project/gapic/releases/download/ts-v5.8.0/protoc-gen-typescript_gapic_5.8.0.tar.gz"
+  sha256 "e42a469114f2771481558e9c3160688d451000e58fc775424a2470d2f65ba768"
   license "Apache-2.0"
-  version "5.7.3"
+  version "5.8.0"
 
   depends_on "node"
 
