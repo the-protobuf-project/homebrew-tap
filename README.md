@@ -33,6 +33,7 @@ The names are fully qualified (`the-protobuf-project/tap/<name>`), so no separat
 | --- | --- | --- |
 | `buffers` | Generate FlatBuffers, Cap n Proto, ROS and Wire schema from AIP-annotated protobuf | `brew install --cask the-protobuf-project/tap/buffers` |
 | `gnostic` | Tool for building better REST APIs through knowledge; converts OpenAPI to/from Protocol Buffers and generates OpenAPI/JSON Schema from .proto files | `brew install --cask the-protobuf-project/tap/gnostic` |
+| `kiln` | A compiler for API definitions, with lint, fixes and breaking-change checks | `brew install --cask the-protobuf-project/tap/kiln` |
 | `protoc-gen-cache` | Generate typed read-through cache decorators over protoc-gen-store stores | `brew install --cask the-protobuf-project/tap/protoc-gen-cache` |
 | `protoc-gen-codemode` | Protoc plugin generating typed, sandboxed Code Mode APIs from gRPC protos | `brew install --cask the-protobuf-project/tap/protoc-gen-codemode` |
 | `protoc-gen-http` | Generate HTTP/JSON transcoding for gRPC services from google.api.http | `brew install --cask the-protobuf-project/tap/protoc-gen-http` |
