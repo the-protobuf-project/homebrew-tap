@@ -37,7 +37,7 @@ The names are fully qualified (`the-protobuf-project/tap/<name>`), so no separat
 | `protoc-gen-cache` | Generate typed read-through cache decorators over protoc-gen-store stores | `brew install --cask the-protobuf-project/tap/protoc-gen-cache` |
 | `protoc-gen-codemode` | Protoc plugin generating typed, sandboxed Code Mode APIs from gRPC protos | `brew install --cask the-protobuf-project/tap/protoc-gen-codemode` |
 | `protoc-gen-http` | Generate HTTP/JSON transcoding for gRPC services from google.api.http | `brew install --cask the-protobuf-project/tap/protoc-gen-http` |
-| `protoc-gen-mcp` | Protoc plugin generating MCP server code (Go, Rust, C++) from Protobuf + gRPC definitions | `brew install --cask the-protobuf-project/tap/protoc-gen-mcp` |
+| `protoc-gen-mcp` | kiln and protoc plugin generating MCP server code (Go, Rust, C++) from Protobuf + gRPC definitions | `brew install --cask the-protobuf-project/tap/protoc-gen-mcp` |
 | `protoc-gen-openapi-solo` | protoc plugin that generates OpenAPI v3 specs from protobuf definitions | `brew install --cask the-protobuf-project/tap/protoc-gen-openapi-solo` |
 | `protoc-gen-orm` | Protoc plugin generating Prisma, GORM & SQL schemas from Protobuf + AIP annotations | `brew install --cask the-protobuf-project/tap/protoc-gen-orm` |
 | `protoc-gen-protorm` | Protoc plugin generating Prisma, GORM & SQL schemas from Protobuf + AIP annotations | `brew install --cask the-protobuf-project/tap/protoc-gen-protorm` |
