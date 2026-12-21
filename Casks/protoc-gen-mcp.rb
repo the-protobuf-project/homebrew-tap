@@ -6,36 +6,39 @@ cask "protoc-gen-mcp" do
     end
   end
 
-  version "1.10.0"
+  version "2.0.2"
 
   on_macos do
     on_arm do
-      sha256 "009d519df6b069da3479c8cbc5b4a131e6ed88ad868a519d2c8883dc1cf2d3a5"
+      sha256 "f08b2c7ec053d01fded7763243a236915e97aafa64b800b062f0978a226a39ab"
       url "https://github.com/the-protobuf-project/mcp/releases/download/v#{version}/protoc-gen-mcp_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f029a701792633304fce353e85a48584ba59626d6544e5aca29684be4098dc6e"
+      sha256 "d7e0cd870a8164b2984e1bc75f3ea238fdcedaab129687f1b5698280a2ac2fd3"
       url "https://github.com/the-protobuf-project/mcp/releases/download/v#{version}/protoc-gen-mcp_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "6bb6f38934cd7021f694534ec70a5cc04a115a80b9512d704d29e509427b33c5"
+      sha256 "d0d7020d3996d09071e454c4314eef8e11d7588f5cff6900f92227947ed69c2d"
       url "https://github.com/the-protobuf-project/mcp/releases/download/v#{version}/protoc-gen-mcp_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ccf291ef30de964ca5d30eb53527e5b9b762fa3fd647fcbcea0677c8f7819f79"
+      sha256 "01c32daa52e02e4ca1f1f4d1ffafb3b9e62f3680a51d14b7bf5f64dc47353906"
       url "https://github.com/the-protobuf-project/mcp/releases/download/v#{version}/protoc-gen-mcp_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "protoc-gen-mcp"
-  desc "Protoc plugin generating MCP server code (Go, Rust, C++) from Protobuf + gRPC definitions"
+  desc "kiln and protoc plugin generating MCP server code (Go, Rust, C++) from Protobuf + gRPC definitions"
   homepage "https://github.com/the-protobuf-project/mcp"
 
   livecheck do
     skip "Auto-generated on release."
   end
+  depends_on cask: [
+      "the-protobuf-project/tap/kiln",
+    ]
 
   binary "protoc-gen-mcp"
 
