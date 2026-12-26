@@ -36,6 +36,7 @@ The names are fully qualified (`the-protobuf-project/tap/<name>`), so no separat
 | `kiln` | A compiler for API definitions, with lint, fixes and breaking-change checks | `brew install --cask the-protobuf-project/tap/kiln` |
 | `kiln@0.4.3` | A compiler for API definitions, with lint, fixes and breaking-change checks | `brew install --cask the-protobuf-project/tap/kiln@0.4.3` |
 | `kiln@0.4.4` | A compiler for API definitions, with lint, fixes and breaking-change checks | `brew install --cask the-protobuf-project/tap/kiln@0.4.4` |
+| `kiln@0.4.5` | A compiler for API definitions, with lint, fixes and breaking-change checks | `brew install --cask the-protobuf-project/tap/kiln@0.4.5` |
 | `protoc-gen-cache` | Generate typed read-through cache decorators over protoc-gen-store stores | `brew install --cask the-protobuf-project/tap/protoc-gen-cache` |
 | `protoc-gen-codemode` | Protoc plugin generating typed, sandboxed Code Mode APIs from gRPC protos | `brew install --cask the-protobuf-project/tap/protoc-gen-codemode` |
 | `protoc-gen-http` | Generate HTTP/JSON transcoding for gRPC services from google.api.http | `brew install --cask the-protobuf-project/tap/protoc-gen-http` |
