@@ -31,7 +31,7 @@ The names are fully qualified (`the-protobuf-project/tap/<name>`), so no separat
 
 | Cask | Description | Install |
 | --- | --- | --- |
-| `buffers` | Generates FlatBuffers, Cap'n Proto, Thrift, ROS and Wire schema from protobuf | `brew install --cask the-protobuf-project/tap/buffers` |
+| `buffers` | Turns protobuf into FlatBuffers, Cap'n Proto, Thrift, ROS, Wire and nanopb | `brew install --cask the-protobuf-project/tap/buffers` |
 | `gnostic` | Tool for building better REST APIs through knowledge; converts OpenAPI to/from Protocol Buffers and generates OpenAPI/JSON Schema from .proto files | `brew install --cask the-protobuf-project/tap/gnostic` |
 | `kiln` | A compiler for API definitions, with lint, fixes and breaking-change checks | `brew install --cask the-protobuf-project/tap/kiln` |
 | `kiln@0.4.3` | A compiler for API definitions, with lint, fixes and breaking-change checks | `brew install --cask the-protobuf-project/tap/kiln@0.4.3` |
