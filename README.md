@@ -45,7 +45,7 @@ The names are fully qualified (`the-protobuf-project/tap/<name>`), so no separat
 | `protoc-gen-orm` | Protoc plugin generating Prisma, GORM & SQL schemas from Protobuf + AIP annotations | `brew install --cask the-protobuf-project/tap/protoc-gen-orm` |
 | `protoc-gen-protorm` | Protoc plugin generating Prisma, GORM & SQL schemas from Protobuf + AIP annotations | `brew install --cask the-protobuf-project/tap/protoc-gen-protorm` |
 | `protoc-gen-sdk` | Generate Stainless-style SDK repositories (Go first; TypeScript and Python next) from protobuf/AIP APIs on top of GAPIC | `brew install --cask the-protobuf-project/tap/protoc-gen-sdk` |
-| `protoc-gen-service` | Generate AIP standard-method gRPC servers, change feeds and error reasons over protoc-gen-store repositories | `brew install --cask the-protobuf-project/tap/protoc-gen-service` |
+| `protoc-gen-service` | kiln and protoc plugin generating AIP standard-method gRPC servers, change feeds and error reasons over protoc-gen-store repositories | `brew install --cask the-protobuf-project/tap/protoc-gen-service` |
 | `protoc-gen-store` | Protoc plugin generating Prisma, GORM & SQL schemas from Protobuf + AIP annotations | `brew install --cask the-protobuf-project/tap/protoc-gen-store` |
 
 <!-- END GENERATED CASK LIST -->
