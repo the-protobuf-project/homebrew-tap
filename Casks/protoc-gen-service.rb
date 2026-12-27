@@ -6,36 +6,39 @@ cask "protoc-gen-service" do
     end
   end
 
-  version "0.8.0"
+  version "0.9.0"
 
   on_macos do
     on_arm do
-      sha256 "f2478324efc28e0c493b70b13884d0ea492fcae6bedf3ca0a631c73f3cd21cd9"
+      sha256 "7330e0e0b3a52dc6d2f5bbc8975b40d3b8756919c5e687a35b0a878dd28dcc23"
       url "https://github.com/the-protobuf-project/service/releases/download/v#{version}/protoc-gen-service_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "90569e8e7f458844da8a553e85c99eef06f621716d2a341c3f2c62ec1ba58eb4"
+      sha256 "14361066d49b45aaaadca7583e260e95403357839344a131ecad8040f112ef6f"
       url "https://github.com/the-protobuf-project/service/releases/download/v#{version}/protoc-gen-service_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "eee00ac5baf7152d7c359b741a0950c80b89bf4782f4fb4e6dacfc9327fb2f0c"
+      sha256 "2fa7491a2dc39fb884617de8bba42ba97dea883c0eb5af3d6a0a08e41c3ef5a3"
       url "https://github.com/the-protobuf-project/service/releases/download/v#{version}/protoc-gen-service_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "181bc0eb62e3f60f27f26c80d07cc0f283737e558433c091a24fe3e226352543"
+      sha256 "3b92c085502cb54df9b198e587a789ab44a61b54381f5c4821e58a89c5e2e8ad"
       url "https://github.com/the-protobuf-project/service/releases/download/v#{version}/protoc-gen-service_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "protoc-gen-service"
-  desc "Generate AIP standard-method gRPC servers, change feeds and error reasons over protoc-gen-store repositories"
+  desc "kiln and protoc plugin generating AIP standard-method gRPC servers, change feeds and error reasons over protoc-gen-store repositories"
   homepage "https://github.com/the-protobuf-project/service"
 
   livecheck do
     skip "Auto-generated on release."
   end
+  depends_on cask: [
+      "the-protobuf-project/tap/kiln",
+    ]
 
   binary "protoc-gen-service"
 
